@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms colossus_bare_metal_node_reentrancy_blocked
+#print axioms colossus_bare_metal_node_underpaid_rejected
+#print axioms colossus_bare_metal_node_zero_owner_rejected
+#print axioms colossus_bare_metal_node_mint_preserves_cap
+#print axioms colossus_bare_metal_node_mint_conserves_supply_diff
+end LeanVerify
